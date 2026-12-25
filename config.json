@@ -1,0 +1,100 @@
+{
+  "active_profile": "gta_on_foot",
+  "toggle_key": "f8",
+  "quit_key": "f10",
+  "sound_cues": true,
+  "always_on_top": false,
+  "profile_keys": {
+    "f1": "gta_on_foot",
+    "f2": "gta_driving"
+  },
+  "update_hz": 120,
+  "mouse": {
+    "sensitivity": 0.018,
+    "smoothing": 0.35,
+    "curve_exponent": 1.35,
+    "deadzone": 0.08,
+    "invert_y": false,
+    "decay_rate": 0.18,
+    "max_stick": 1.0
+  },
+  "steering": {
+    "ramp_speed": 6.0,
+    "return_speed": 10.0
+  },
+  "profiles": {
+    "gta_on_foot": {
+      "label": "GTA On-Foot",
+      "description": "WASD move, Mouse camera/aim, LMB shoot (RT), RMB aim (LT)",
+      "smooth_steering": false,
+      "keys": {
+        "w": "LS_UP",
+        "s": "LS_DOWN",
+        "a": "LS_LEFT",
+        "d": "LS_RIGHT",
+        "space": "X",
+        "shift": "A",
+        "ctrl": "LS_CLICK",
+        "c": "RS_CLICK",
+        "e": "DPAD_RIGHT",
+        "f": "Y",
+        "r": "B",
+        "q": "RB",
+        "tab": "LB",
+        "g": "DPAD_LEFT",
+        "up": "DPAD_UP",
+        "down": "DPAD_DOWN",
+        "left": "DPAD_LEFT",
+        "right": "DPAD_RIGHT",
+        "enter": "START",
+        "esc": "START",
+        "m": "BACK",
+        "1": "DPAD_UP",
+        "2": "DPAD_DOWN",
+        "i": "RS_UP",
+        "k": "RS_DOWN",
+        "j": "RS_LEFT",
+        "l": "RS_RIGHT"
+      },
+      "mouse_buttons": {
+        "left": "RT",
+        "right": "LT",
+        "middle": "RS_CLICK"
+      }
+    },
+    "gta_driving": {
+      "label": "GTA Driving",
+      "description": "W gas (RT), S brake/reverse (LT), A/D smooth steer, Space handbrake (RB)",
+      "smooth_steering": true,
+      "keys": {
+        "w": "RT",
+        "s": "LT",
+        "a": "LS_LEFT",
+        "d": "LS_RIGHT",
+        "space": "RB",
+        "shift": "LS_CLICK",
+        "f": "Y",
+        "q": "LB",
+        "e": "LS_CLICK",
+        "h": "LS_CLICK",
+        "c": "BACK",
+        "r": "X",
+        "up": "DPAD_UP",
+        "down": "DPAD_DOWN",
+        "left": "DPAD_LEFT",
+        "right": "DPAD_RIGHT",
+        "enter": "START",
+        "m": "BACK",
+        "i": "RS_UP",
+        "k": "RS_DOWN",
+        "j": "RS_LEFT",
+        "l": "RS_RIGHT"
+      },
+      "mouse_buttons": {
+        "left": "X",
+        "right": "LB",
+        "middle": "RS_CLICK"
+      }
+    }
+  }
+}
