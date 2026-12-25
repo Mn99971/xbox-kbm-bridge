@@ -8,6 +8,9 @@ on:
 jobs:
   build-windows:
     runs-on: windows-latest
+    timeout-minutes: 15
+    env:
+      VGAMEPAD_SKIP_VIGEMBUS_INSTALL: "true"
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4

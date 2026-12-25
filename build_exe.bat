@@ -13,6 +13,7 @@ if not exist ".venv\Scripts\python.exe" (
 )
 
 echo Installing dependencies + PyInstaller...
+set VGAMEPAD_SKIP_VIGEMBUS_INSTALL=true
 call .venv\Scripts\python.exe -m pip install --upgrade pip
 call .venv\Scripts\pip.exe install -r requirements.txt pyinstaller
 
